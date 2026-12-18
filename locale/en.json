@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "DeepSeek balance",
+    "description": "Shows the signed-in DeepSeek account's total balance (recharge plus bonus credit) below the message composer. It refreshes automatically every 30 seconds and after new model usage, and can be refreshed with a click. Requires a signed-in DeepSeek account."
+  }
+}
